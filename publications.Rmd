@@ -1,0 +1,26 @@
+---
+title: "Publications"
+output:
+  html_document:
+    toc: true
+---
+
+A full list, and updated list of my paper can be found in my [Lattes CV](http://lattes.cnpq.br/5241799121437269){target="_blank"} (an English version is also available)
+
+## Book
+
+-   Bastos & Wilkinson. Análise Estatística de Simuladores (Statistical Analysis of Computer Experiments). Simpósio Nacional de Probabilidade e Estatística 19o (SINAPE). [PDF](files/SINAPE.pdf)
+
+## Book chapters
+
+-   Bastos, Carvalho & Gomes. Modelling misreported data in Building a Platform for Data-Driven Pandemic Prediction From Data Modelling to Visualisation - The CovidLP Project, Chapman Hall, 2022
+-   Gammerman, Mayrink & Bastos. Pandemic Data, in Building a Platform for Data-Driven Pandemic Prediction From Data Modelling to Visualisation - The CovidLP Project, Chapman Hall, 2022
+-   Pontes et al.. Pandemia de Covid-19 e os Povos Indígenas no Brasil: cenários sociopolíticos e epidemiológicos, in Os impactos sociais da Covid-19 no Brasil: populações vulnerabilizadas e respostas à pandemia. Editora Fiocruz, 2021.
+-   Estimativa de risco de espalhamento da Covid-19 no Brasil e avaliação da vulnerabilidade socioeconômica nas microrregiões brasileiras. In Covid-19 no Brasil: cenários epidemiológicos e vigilância em saúde. Editora Fiocruz, 2021
+-   Pandemia pelo SARS-CoV-2 no estado do Amazonas. In Covid-19 no Brasil: cenários epidemiológicos e vigilância em saúde. Editora Fiocruz, 2021
+-   Vulnerabilidade das populações indígenas à pandemia de COVID-19 no Brasil e os desafios para o seu monitoramento. In Covid-19 no Brasil: cenários epidemiológicos e vigilância em saúde. Editora Fiocruz, 2021
+-   Carvalho, Struchiner, Bastos. Bayesian Inference of Deterministic Population Growth Models, In Interdisciplinary Bayesian Statistics: EBEB 2014. Springer, 2015.
+
+## R package
+
+-   Nowcaster: [site](https://covid19br.github.io/nowcaster/) [github](https://github.com/covid19br/nowcaster/) ![](files/nowcaster.png){width="20%"}

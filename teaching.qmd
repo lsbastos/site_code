@@ -1,0 +1,54 @@
+---
+title: "Teaching"
+---
+
+### 2026
+
+-   Introduction to Statistics (impatech - IMPA Tech maths undergrad)
+
+### 2025
+
+-   Introduction to Probability (impatech)
+-   Introduction to Statistics (impatech) [Link](https://github.com/lsbastos/md21)
+
+### 2024
+
+-   PhD Seminar III (Epi - Epidemiology graduate program, Fiocruz)
+-   Statistics for Epidemiology II (Epi) [Link](https://github.com/lsbastos/eae2)
+
+### 2023
+
+-   Introduction to statistical learning (BCS - Computational and Systems Biology graduate program, Fiocruz)
+-   Introduction to data science (Epi)
+-   PhD Seminar III (Epi)
+
+### 2022
+
+-   PhD Seminar III (Epi)
+
+### 2021
+
+-   Applied Bayesian modelling (Epi)
+-   PhD Seminar III (Epi)
+
+### 2019
+
+-   Quantitative methods in biosciences (BCS)
+-   STEPH Statistics for Epidemiology and Population Health (facilitator) (LSHTM)
+
+### 2018
+
+-   Statistical modelling I (Epi)[Link](https://gitlab.procc.fiocruz.br/marcelo/me-I)
+-   Applied Bayesian modelling (Epi)
+-   Quantitative methods in biosciences (Métodos quantitativos em biociências) (BCS)
+-   Mathematical and statistical modelling for epidemics (BCS)
+
+### 2017
+
+-   Statistics for Epidemiology I (Epi)
+-   Applied Bayesian modelling (Epi)
+-   Statistical modelling II (Epi)
+
+### 2016 and before
+
+I taught several courses for statistics undergrad like sampling techniques, survival analyses, stochastic processes, design of experiments, probability, Bayesian inference, and others. From 2010 to 2012, I was an adjunct professor at the department of statistics at the Federal Fluminense University (UFF). In 2006, I was an assistant professor at the Federal University of Paraná (UFRJ) and one year before I was an assistant professor at the National School of Statistical Sciences (ENCE/IBGE).

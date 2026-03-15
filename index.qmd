@@ -1,0 +1,100 @@
+---
+title: Dr Leonardo Bastos, PhD
+---
+
+::: column-margin
+![Leo at 2024 ISBA World meeting, Venice, Italy](files/leo_isba.jpeg){fig-align="right" width="100%"}
+:::
+
+-   Public health researcher at [PROCC](https://portal.fiocruz.br/programa-de-computacao-cientifica){target="_blank"}/[Fiocruz](http://www.fiocruz.br){target="_blank"}, Brazil.
+
+    ![](files/fiocruz.png){width="25%"}
+
+-   Associate professor at [IMPA tech](https://impatech.edu.br/)
+
+    ![](files/impatech.png){width="25%"}
+
+-   Specialist at statistical models for Infectious disease epidemiology.
+
+-   Coordinator of the InfoGripe system ([Dashboard](https://danielcamara.shinyapps.io/infogripe-online/) by Dr. Daniel Camara).
+
+
+### Online CVs
+
+  - Lattes CV: [lattes.cnpq.br/5241799121437269](http://lattes.cnpq.br/5241799121437269)
+  - Google Scholar ID: [A5VmZYMAAAAJ](https://scholar.google.com/citations?user=A5VmZYMAAAAJ&hl=en) (Useful for h-index and citations)
+  - Orcid: [0000-0002-1406-0122](https://orcid.org/0000-0002-1406-0122)
+  - Scopus: [55648716900](https://www.scopus.com/authid/detail.uri?authorId=55648716900)
+
+
+### Filliation
+
+```{r}
+#| eval: false
+
+Fundação Oswaldo Cruz - Fiocruz, Presidência, Programa de Computação Científica - PROCC, Rio de Janeiro, Brazil
+
+Instituto de Matemática Pura e Aplicada e Tecnologia - IMPA Tech, Rio de Janeiro, Brazil
+
+```
+
+### Scholarships
+
+```{r}
+#| eval: false
+CNPq produtivity grant number: 302603/2025-5
+
+FAPERJ Cientista Nosso Estado grant number: E-26/204.098/2024 
+```
+
+
+## Education
+
+-   PhD in Statistics, 2006-2010, [The University of Sheffield](https://sheffield.ac.uk/), UK.\
+    Thesis: [Validating Gaussian Process Models in Computer Experiments](https://etheses.whiterose.ac.uk/id/oai_id/oai:etheses.whiterose.ac.uk:963)\
+    Supervisors: Prof. Jeremy Oakley and Prof. Tony O'Hagan
+
+-   MSc in Statistics, 2002-2003, [Federal University of Rio de Janeiro](https://ufrj.br/en/), Brazil\
+    Dissertation: [Modelos dinâmicos e estáticos de sobrevivência com fragilidade espacial](https://minerva.ufrj.br/F/?func=direct&doc_number=000654643&local_base=UFR01)\
+    Supervisor: Prof. Dani Gamerman
+
+-   BSc in Statistics, 1998-2002, [Federal University of Minas Gerais](https://ufmg.br/), Brazil
+
+## Awards
+
+-   Study UK Alumni Awards 2024 Brazil in the area of Science and sustainability ([News](https://fiocruz.br/en/noticia/2024/03/researcher-fiocruz-wins-award-uk-his-scientific-career) and [Video](https://www.youtube.com/live/90yeVrGI8jc?si=FqnZT7PgPJB1yiVp&t=3462){target="_blank"})
+-   UFMG medal of honour 2024 ([News](https://ufmg.br/comunicacao/noticias/ex-alunos-de-destaque-recebem-nesta-quinta-feira-a-medalha-de-honra-ufmg) and [about the prize](https://www.ufmg.br/copi/sempreufmg/medalha-de-honra/){target="_blank"})
+-   Travel support award for the participation at the International Society for Bayesian Analysis (ISBA) World Meeting, 2016.
+-   3rd place on Best MSc dissertation competition at the National Symposium of Statistics and Probability, 2004 ([News](https://ppge.im.ufrj.br/leonardo-s-bastos-3a-melhor-dissertacao-de-mestrado-no-sinape-2004/))
+
+### Students and collaborators awards
+
+First place to Guilherme Silva in the Master dissertation award at the 25th SINAPE, 2024.
+
+Honour mention to Fernanda Oliveria's PhD thesis in the 2023 Oswaldo Cruz Thesis Award (Prêmio Oswaldo Cruz de Teses 2023) in the category Population Health, 2023.
+
+Best hemotherapy paper at the HEMO2022, Congresso Brasileiro de Hematologia, Hemoterapia e Terapia Celular, 2022.
+
+Honour mention to Gisele V. Rocha paper at the IV Escola Brasileira de Modelagem Molecular (EBMM) , 2017.
+
+Second place to Natalia Paiva in the Scientific Initiation award at the 20th SINAPE, 2012.
+
+## Address:
+
+```{r}
+#| eval: false
+PROCC, Residência Oficial, Av. Brasil, 4365 - Manguinhos, 
+Rio de Janeiro, RJ, Brazil. CEP: 21040-900. 
+```
+
+### Contact:
+
+```         
+leonardo.bastos @ {fiocruz.br; impatech.edu.br}
+```
+
+Last update:
+
+```{r, echo=F}
+date()
+```

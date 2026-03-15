@@ -1,0 +1,43 @@
+project:
+  type: website
+  render:
+    - index.qmd
+    - teaching.qmd
+    - publications.qmd
+    - about.qmd
+
+website:
+  title: ""
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - teaching.qmd
+      - publications.qmd
+      - href: about.qmd
+        text: About
+    right:
+    - icon: github
+      href: http://github.com/lsbastos
+      target: _blank
+    - text: "{{< iconify simple-icons bluesky >}}"
+      href: https://bsky.app/profile/leosbastos.bsky.social
+      target: _blank
+    - text: "{{< ai google-scholar >}}"
+      href: https://scholar.google.com/citations?user=A5VmZYMAAAAJ
+      target: _blank
+    - text: "{{< iconify simple-icons orcid>}}"
+      href: https://orcid.org/0000-0002-1406-0122
+      target: _blank
+  
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly    
+    css: styles.css
+    code-copy: true
+    toc: false
+
+editor: visual
+

@@ -1,0 +1,36 @@
+## Short bio
+
+I am an applied Bayesian (bio)statistician holding a permanent research position at the Scientific Computing Programme [PROCC](https://portal.fiocruz.br/programa-de-computacao-cientifica), Oswaldo Cruz Foundation [Fiocruz](https://portal.fiocruz.br/en), Rio de Janeiro, Brazil since December 2012. And since 2025, a part-time associate professor at [IMPAtech](https://impatech.edu.br/) teaching statistics realted courses. I am a CNPq fellow (bolsa de produtividade) and a FAPERJ fellow scientist (Cientista Nosso Estado). I am an elected member of [ISI](https://isi-web.org/) and a registered statistician at the Brazilian Statistical Council [CONRE2](https://www.conre2.org.br/).
+
+I spent a sabbatical period (2019-2020) in London working on infectious disease modelling at the [Department of Infectious Disease Epidemiology](https://www.lshtm.ac.uk/research/faculties/eph/ided) and in the [CMMID](https://www.lshtm.ac.uk/research/centres/centre-mathematical-modelling-infectious-diseases) in the London School of Hygiene and Tropical Medicine [LSHTM](https://www.lshtm.ac.uk/), UK.
+
+My main research interests are on developing Bayesian statistical solutions/models to applied problems, usually research questions related to infectious diseases epidemiology. Last but not least, I am a father of three boys and a husband. My wife is a lecturer of epidemiology and statistics at [IFRJ](https://www.ifrj.edu.br/), we also have a couple of papers and projects together.
+
+![My family in a wedding, June 2024](files/family.jpeg)
+
+Prof Rosangela Loschi (UFMG) and Prof. Dani Gamerman (UFRJ) played a very important role in my academic career. I never thought I would leave Belo Horizonte and thanks to Rosangela I moved to Rio de Janeiro to start my MSc in Statistics under Dani's supervision. And then I realized that I should try to do a PhD abroad and Dani (and other professors at UFRJ like Hedibert Lopes, Marco Ferreira, Alexandra Schmidt and Helio Migon) supported me to apply for PhD abroad. This is how I ended up in the UK.
+
+![My MSc supervisor, Prof Dani Gamerman (UFRJ), and my BSc supervisor, Prof Rosangela Loschi (UFMG), in the 2024 ISBA, Veneza, Italia.](files/dani_leo_rosangela.jpeg)
+
+## Important links:
+
+-   Bayesian Statistical softwares
+    -   INLA: <http://www.r-inla.org/>
+    -   Stan: <https://mc-stan.org/>
+    -   Nimble: <https://r-nimble.org/>
+-   Brazilian microdata:
+    -   PNS: [IBGE description](https://www.ibge.gov.br/estatisticas/sociais/saude/9160-pesquisa-nacional-de-saude.html?edicao=9161&t=sobre) and [download and analysis in R](http://asdfree.com/pesquisa-nacional-de-saude-pns.html)
+    -   Vigitel: <http://tabnet.datasus.gov.br/cgi/vigitel/vigteldescr.htm>
+    -   Datasus: <http://datasus.saude.gov.br/informacoes-de-saude/servicos2/transferencia-de-arquivos>
+
+## Random stuff
+
+-   My [Erdős Number](https://en.wikipedia.org/wiki/Erd%C5%91s_number) is 4: Bastos \> O'Hagan \> Leonard \> Taylor \> Erdős (Calculate yours: [Link](https://mathscinet.ams.org/mathscinet/freeTools.html?version=2))
+    -   Curiosity note: A list of my academic ancestors: O'Hagan, Lindley, Barnard, Poisson, Lagrange, Laplace, Euler, Bernoulli
+-   My profile in the [Mathematics Genealogy project](https://genealogy.math.ndsu.nodak.edu/id.php?id=144359)
+-   I am a Taekwondo student holding a 1st DAN black belt. My masters are:
+    -   [Master Erico Soares](http://soaresteam.com.br)
+
+    -   [Grandmaster Renato Ribeiro](https://www.kimtkd.com.br/)
+
+        ![Belt exam, 2015.](files/exame_vermelha.jpeg){fig-align="center" width="75%"}
